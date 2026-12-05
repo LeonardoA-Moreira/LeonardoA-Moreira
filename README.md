@@ -13,7 +13,7 @@
 
 <p align="center">
   <strong>Desenvolvimento · Dados · Tecnologia da Informação</strong><br />
-  Atibaia, SP · Português nativo · Inglês intermediário
+  Atibaia, SP · Português nativo · Inglês Básico
 </p>
 
 ## 👋 Olá! Eu sou o Leonardo
