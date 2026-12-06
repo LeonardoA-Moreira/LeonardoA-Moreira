@@ -1,14 +1,15 @@
-<!-- Mantenha a pasta assets ao lado deste README para exibir as imagens. -->
+<!-- README independente: as imagens são carregadas por URLs públicas. -->
+<h1 align="center">Olá, eu sou Leonardo Ampudia Moreira 👋</h1>
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Leonardo Ampudia Moreira. Estudante de Engenharia da Computação, em busca de estágio ou assistência em TI. Animação com Python, C, SQL, Power BI, HTML, CSS e JavaScript." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=30&amp;duration=3500&amp;pause=1200&amp;color=65E2E6&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=65&amp;lines=Hello%2C+World%21" width="850" alt="Animação de digitação: Hello, World!" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/leonardoampudia/" aria-label="Acessar meu LinkedIn"><img src="./assets/linkedin.svg" height="38" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/leonardoampudia/" aria-label="Acessar meu LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge" height="30" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:leonardo.ampudia1@gmail.com" aria-label="Enviar um e-mail"><img src="./assets/email.svg" height="38" alt="E-mail" /></a>
+  <a href="mailto:leonardo.ampudia1@gmail.com" aria-label="Enviar um e-mail"><img src="https://img.shields.io/badge/E--mail-Contato-8B5CF6?style=for-the-badge" height="30" alt="E-mail" /></a>
   &nbsp;
-  <a href="https://github.com/LeonardoA-Moreira?tab=repositories" aria-label="Explorar meus repositórios"><img src="./assets/repositorios.svg" height="38" alt="Repositórios" /></a>
+  <a href="https://github.com/LeonardoA-Moreira?tab=repositories" aria-label="Explorar meus repositórios"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="30" alt="Repositórios" /></a>
 </p>
 
 <p align="center">
@@ -116,6 +117,6 @@ Estou em busca de uma oportunidade para iniciar minha trajetória profissional e
 **[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/leonardoampudia/)** ou envie um e-mail para **[leonardo.ampudia1@gmail.com](mailto:leonardo.ampudia1@gmail.com)**.
 
 <p align="center">
-  <img src="./assets/fluxo.gif" width="100%" alt="Linha decorativa animada em ciano e violeta." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:65E2E6,100:8B5CF6&amp;height=100&amp;section=footer" width="100%" alt="Linha decorativa animada em ciano e violeta." />
   <sub>Aprender, construir e evoluir. Um projeto de cada vez.</sub>
 </p>
